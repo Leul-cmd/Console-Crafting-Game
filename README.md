@@ -25,14 +25,12 @@ g++ -std=c++17 -Wall -Wextra -o crafting_game main.cpp
 
 ## Example Usage
 Crafting Game (commands: gather wood, gather stone, craft plank, craft axe, status, quit)
-
 gather wood
 Got 2 wood (total: 2)
-
 craft plank
 Crafted 1 plank
-
 status
 Wood: 0, Stone: 0, Planks: 1, Axes: 0
-
 quit
+
+Challenge Solved: If a player tried to craft something without enough items, the game took away the wrong amount. It was solved by checking if the player has enough items before taking any away.
